@@ -1,0 +1,131 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Status values are enforced in application code. SQLite has no enums.
+model User {
+  id             String          @id @default(cuid())
+  email          String          @unique
+  passwordHash   String
+  name           String
+  role           String
+  sessionVersion Int             @default(0)
+  createdAt      DateTime        @default(now())
+  affiliate      Affiliate?
+  resetTokens    PasswordReset[]
+}
+
+model Affiliate {
+  id              String      @id @default(cuid())
+  userId          String      @unique
+  user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  code            String      @unique
+  status          String
+  platform        String
+  socialHandles   String
+  recruitmentNote String
+  payoutDetails   String
+  termsAcceptedAt DateTime
+  createdAt       DateTime    @default(now())
+  clicks          Click[]
+  candidates      Candidate[]
+  payouts         Payout[]
+}
+
+model Click {
+  id          String      @id @default(cuid())
+  affiliateId String
+  affiliate   Affiliate   @relation(fields: [affiliateId], references: [id], onDelete: Cascade)
+  createdAt   DateTime    @default(now())
+  referrer    String?
+  utmSource   String?
+  utmMedium   String?
+  utmCampaign String?
+  utmTerm     String?
+  utmContent  String?
+  ipHash      String
+  uaHash      String
+  duplicate   Boolean     @default(false)
+  candidates  Candidate[]
+
+  @@index([affiliateId, createdAt])
+  @@index([ipHash, createdAt])
+}
+
+model Candidate {
+  id              String    @id @default(cuid())
+  affiliateId     String?
+  affiliate       Affiliate? @relation(fields: [affiliateId], references: [id], onDelete: SetNull)
+  clickId         String?
+  click           Click?    @relation(fields: [clickId], references: [id], onDelete: SetNull)
+  firstName       String
+  lastName        String
+  email           String
+  phone           String
+  location        String
+  experience      String
+  availability    String
+  rightToWork     Boolean
+  consentAt       DateTime
+  status          String
+  accessTokenHash String    @unique
+  trainingAt      DateTime?
+  agreementAt     DateTime?
+  regions         String?
+  hoursPerWeek    String?
+  startWhen       String?
+  callBookedAt    DateTime?
+  onboardedAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  payout          Payout?
+
+  @@index([email])
+  @@index([affiliateId])
+  @@index([status])
+}
+
+model Payout {
+  id          String    @id @default(cuid())
+  affiliateId String
+  affiliate   Affiliate @relation(fields: [affiliateId], references: [id], onDelete: Cascade)
+  candidateId String    @unique
+  candidate   Candidate @relation(fields: [candidateId], references: [id], onDelete: Cascade)
+  amountPence Int
+  status      String
+  notes       String    @default("")
+  createdAt   DateTime  @default(now())
+  reviewedAt  DateTime?
+  paidAt      DateTime?
+
+  @@index([status])
+  @@index([affiliateId])
+}
+
+model Setting {
+  key   String @id
+  value String
+}
+
+model PasswordReset {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+}
+
+model MailLog {
+  id        String   @id @default(cuid())
+  to        String
+  subject   String
+  body      String
+  createdAt DateTime @default(now())
+}
