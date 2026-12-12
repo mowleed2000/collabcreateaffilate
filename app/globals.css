@@ -85,8 +85,8 @@ a { color: inherit; }
   gap: 24px;
   min-height: 78px;
 }
-.wordmark { width: 214px; height: 46px; display: block; overflow: visible; }
-.wordmark-name { font-size: 28px; fill: currentColor; }
+.wordmark { width: 280px; height: 46px; display: block; overflow: visible; }
+.wordmark-name { font-size: 26px; fill: currentColor; }
 .wordmark-sub {
   font-family: var(--font-body);
   font-size: 10px;

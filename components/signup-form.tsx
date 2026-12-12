@@ -52,7 +52,7 @@ export function SignupForm({ payout }: { payout: string }) {
       </div>
       <div className="field">
         <label htmlFor="payoutDetails">Payout details</label>
-        <p className="hint">A placeholder for where an approved payout should be sent. Do not enter a real account number until Calabrate confirms the payment method. Nothing here is sent to a bank.</p>
+        <p className="hint">A placeholder for where an approved payout should be sent. Do not enter a real account number until Collab Create Financing confirms the payment method. Nothing here is sent to a bank.</p>
         <textarea id="payoutDetails" name="payoutDetails" required placeholder="Example: PayPal name@example.com" aria-invalid={Boolean(errors.payoutDetails)} />
         {errors.payoutDetails ? <p className="field-error">{errors.payoutDetails}</p> : null}
       </div>

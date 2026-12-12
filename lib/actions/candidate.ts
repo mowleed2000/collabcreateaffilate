@@ -56,7 +56,7 @@ export async function apply(_prev: FormState, formData: FormData): Promise<FormS
   try {
     await sendMail(
       parsed.data.email.toLowerCase(),
-      "Your Calabrate caller application",
+      "Your Collab Create Financing caller application",
       `We have your application.\n\nContinue onboarding with this private link:\n${link}\n\nThe role is commission-only. You are paid when a deal is closed and the facility is funded, not for hours or for each call. Keep this link. It is how you return to your onboarding steps.`,
     );
   } catch (error) {

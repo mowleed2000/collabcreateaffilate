@@ -58,11 +58,11 @@ export default async function OnboardingPage({
     <div className="wrap page-intro" style={{ maxWidth: "46rem" }}>
       <p className="eyebrow">Onboarding</p>
       <h1>{candidate.firstName}, your application is in.</h1>
-      <p className="lede">Work through the steps in order. Calabrate can also move the stage, including to onboarded, after the call.</p>
+      <p className="lede">Work through the steps in order. Collab Create Financing can also move the stage, including to onboarded, after the call.</p>
       {query.error ? <p className="banner banner-bad" role="alert">{query.error}</p> : null}
       {closed ? <p className="banner">This application is {candidate.status === "REJECTED" ? "closed" : "withdrawn"}. There is nothing further to complete here.</p> : null}
       {candidate.status === "ONBOARDED" ? (
-        <p className="banner" role="status">You are marked onboarded. If an affiliate referred you, their payout is raised separately and stays pending until Calabrate reviews it. Your own commission, if any, still depends on closed and funded deals.</p>
+        <p className="banner" role="status">You are marked onboarded. If an affiliate referred you, their payout is raised separately and stays pending until Collab Create Financing reviews it. Your own commission, if any, still depends on closed and funded deals.</p>
       ) : null}
       <ol className="checklist">
         {steps.map((step) => {
@@ -83,7 +83,7 @@ export default async function OnboardingPage({
                   <input type="hidden" name="token" value={token} />
                   <div className="agreement">
                     <p><strong>Placeholder — not a legal agreement.</strong> Replace this with a solicitor-reviewed partner agreement before launch.</p>
-                    <p>You would work with Calabrate Financing as an independent commission-only caller, not as an employee. Commission is paid only when a deal is closed and the facility is funded. No salary is payable. You would keep business information confidential, describe the role honestly, and confirm you have the right to work in the UK. Calabrate could end the arrangement if the work is misrepresented.</p>
+                    <p>You would work with Collab Create Financing as an independent commission-only caller, not as an employee. Commission is paid only when a deal is closed and the facility is funded. No salary is payable. You would keep business information confidential, describe the role honestly, and confirm you have the right to work in the UK. Collab Create Financing could end the arrangement if the work is misrepresented.</p>
                   </div>
                   <div className="check">
                     <input id="agree" name="agree" type="checkbox" value="on" />
@@ -117,7 +117,7 @@ export default async function OnboardingPage({
               {step.status === "CALL_BOOKED" && state === "now" ? (
                 <form action={markCallBooked}>
                   <input type="hidden" name="token" value={token} />
-                  <p style={{ margin: "8px 0" }}>Calabrate will send a Google Meet link to the email you applied with. This demo does not connect to Google Calendar. Confirm once you have a time booked.</p>
+                  <p style={{ margin: "8px 0" }}>Collab Create Financing will send a Google Meet link to the email you applied with. This demo does not connect to Google Calendar. Confirm once you have a time booked.</p>
                   <button className="button" type="submit">I have booked the call</button>
                 </form>
               ) : null}

@@ -21,8 +21,8 @@ const base = process.env.BASE_URL;
 
 export const metadata: Metadata = {
   metadataBase: base ? new URL(base) : undefined,
-  title: { default: "Calabrate Financing affiliates", template: "%s · Calabrate Financing" },
-  description: "Refer commission-only callers to Calabrate Financing. A set payout is created when someone you referred finishes onboarding.",
+  title: { default: "Collab Create Financing affiliates", template: "%s · Collab Create Financing" },
+  description: "Refer commission-only callers to Collab Create Financing. A set payout is created when someone you referred finishes onboarding.",
 };
 
 export const dynamic = "force-dynamic";

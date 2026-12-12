@@ -64,7 +64,7 @@ export function ApplyForm() {
       {errors.rightToWork ? <p className="field-error">{errors.rightToWork}</p> : null}
       <div className="check">
         <input id="consent" name="consent" type="checkbox" value="on" required />
-        <label htmlFor="consent">I agree to Calabrate Financing storing these details to consider my application and, if I opened an affiliate link in this browser, to attribute it. See the <a href="/privacy">privacy note</a>.</label>
+        <label htmlFor="consent">I agree to Collab Create Financing storing these details to consider my application and, if I opened an affiliate link in this browser, to attribute it. See the <a href="/privacy">privacy note</a>.</label>
       </div>
       {errors.consent ? <p className="field-error">{errors.consent}</p> : null}
       <button className="button" type="submit" disabled={pending}>{pending ? "Sending" : "Submit application"}</button>

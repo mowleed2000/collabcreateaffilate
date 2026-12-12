@@ -16,15 +16,15 @@ export default async function JoinPage() {
         <p className="eyebrow">The role</p>
         <h1>Commission-only caller</h1>
         <p className="lede">
-          A remote role with Calabrate Financing. You contact businesses that may need commercial finance and set conversations for the broker team. Hours are flexible. Training is provided. You are not applying to be an employee.
+          A remote role with Collab Create Financing. You contact businesses that may need commercial finance and set conversations for the broker team. Hours are flexible. Training is provided. You are not applying to be an employee.
         </p>
       </header>
       <ReferralBanner state={referral.state} />
       <div className="two" style={{ marginTop: 12 }}>
         <div className="prose">
           <h2>The work</h2>
-          <p>You speak with businesses, qualify whether a conversation is worth booking, and hand that conversation to Calabrate. The work is remote. You choose hours within the availability you declare.</p>
-          <p>Before you start you read a written induction, accept a partner agreement, complete a short profile, and book then attend a Google Meet onboarding call. Calabrate, or you, can mark the application onboarded once that call has happened.</p>
+          <p>You speak with businesses, qualify whether a conversation is worth booking, and hand that conversation to Collab Create Financing. The work is remote. You choose hours within the availability you declare.</p>
+          <p>Before you start you read a written induction, accept a partner agreement, complete a short profile, and book then attend a Google Meet onboarding call. Collab Create Financing, or you, can mark the application onboarded once that call has happened.</p>
           <h2 style={{ marginTop: 28 }}>What we ask on the form</h2>
           <ul>
             <li>Name, email, phone, and town or city</li>

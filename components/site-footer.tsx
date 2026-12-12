@@ -7,12 +7,12 @@ export function SiteFooter() {
       <div className="wrap">
         <div className="footer-grid">
           <div>
-            <Link href="/" aria-label="Calabrate Financing, home">
+            <Link href="/" aria-label="Collab Create Financing, home">
               <Wordmark />
             </Link>
             <p style={{ marginTop: 16 }}>
-              Affiliate programme for Calabrate Financing. The main site is{" "}
-              <a href="https://calabrate.com">calabrate.com</a>.
+              Affiliate programme for Collab Create Financing. The main site is{" "}
+              <a href="https://collabcreatefinancing.com">collabcreatefinancing.com</a>.
             </p>
           </div>
           <div>
@@ -34,14 +34,14 @@ export function SiteFooter() {
           <div>
             <h2>Contact</h2>
             <ul>
-              <li><a href="mailto:info@calabrate.com">info@calabrate.com</a></li>
+              <li><a href="mailto:info@collabcreatefinancing.com">info@collabcreatefinancing.com</a></li>
               <li><Link href="/privacy">Privacy</Link></li>
               <li><Link href="/terms">Terms of use</Link></li>
             </ul>
           </div>
         </div>
         <p className="footer-note">
-          Affiliates are independent of Calabrate Financing. Payouts are subject to the affiliate terms.
+          Affiliates are independent of Collab Create Financing. Payouts are subject to the affiliate terms.
           These pages include placeholder legal text for a solicitor to replace before the programme is opened to the public.
         </p>
       </div>

@@ -1,6 +1,6 @@
 # Research notes
 
-Decisions for the Calabrate Financing affiliate programme, with the sources they came from. The public site does not repeat these figures as Calabrate’s own results. Caller pages do not quote earnings. Dashboard numbers in a seeded demo are fictional records, not market statistics.
+Decisions for the Collab Create Financing affiliate programme, with the sources they came from. The public site does not repeat these figures as Collab Create Financing's own results. Caller pages do not quote earnings. Dashboard numbers in a seeded demo are fictional records, not market statistics.
 
 ## Recommendation
 
@@ -14,11 +14,11 @@ Raise it only after the approval queue shows that referred people are real and t
 
 UK job ads that state an employee referral amount cluster around **£500** per employer in TalentUp’s reading of ads from January to September 2026 (about 1,180 UK employers). That bonus is for an employee who refers someone who is **hired**, usually after probation. TalentUp also summarises a field experiment (Friebel, Heinz, Hoffman and Zubanov, *Journal of Political Economy*, 2023) in which **larger referral bonuses increased the number of referrals and reduced their quality**.
 
-A Calabrate affiliate is not an employee, and the paid event is not a hire. It is “this person finished onboarding as a commission-only caller”. That bar is easier to fake than a probation period: a video, a checkbox, a profile, and a call. FirstPromoter’s own fraud notes treat self-referral as a standing problem and say the best control is still a human reviewing who signed up.
+A Collab Create Financing affiliate is not an employee, and the paid event is not a hire. It is “this person finished onboarding as a commission-only caller”. That bar is easier to fake than a probation period: a video, a checkbox, a profile, and a call. FirstPromoter’s own fraud notes treat self-referral as a standing problem and say the best control is still a human reviewing who signed up.
 
 Commercial-finance broker income, by contrast, is usually a lender commission on a **funded** facility, often described as about 1–3% (Spark Finance) or 1–5% (Fundably’s published terms). A £50,000 facility at 1% is £500 of broker revenue, and only if it completes. The affiliate bounty is a recruiting cost in front of that, paid whether or not the caller ever funds a deal. £10 is small against one funded case and small enough that a fake onboarding is not a useful fraud. £5 is inside the same range but is weak motivation for someone making a proper post. £10 is the launch figure. It can be edited without a release.
 
-Caller pay is a separate question and is **not** set on this site. UK appointment-setter adverts range from a few pounds per shown meeting to salaried SDR roles. Calabrate’s brief is commission only, paid when a deal is closed and funded. Inventing a percentage or an “average month” would be a false claim. The role page says how the pay works and stops there.
+Caller pay is a separate question and is **not** set on this site. UK appointment-setter adverts range from a few pounds per shown meeting to salaried SDR roles. Collab Create Financing's brief is commission only, paid when a deal is closed and funded. Inventing a percentage or an “average month” would be a false claim. The role page says how the pay works and stops there.
 
 ## Sources
 
@@ -50,7 +50,7 @@ Personal data
 
 Brand
 
-- https://calabrate.com was fetched while this was built. It is a domain listing, not a live Calabrate Financing site. The visual system follows the brief (ink, one accent, a typographic wordmark, UK English) rather than a page that is not the brand yet.
+- The visual system follows the brief: ink, one accent, a typographic wordmark, UK English. There was no live brand site to copy.
 
 ## Patterns borrowed
 
@@ -84,12 +84,12 @@ Brand
 
 **No testimonials and no programme statistics on the marketing pages.** The £10 figure is the fee, not a projection. Seeded names (Maya Okonkwo and the others) are labelled fictional in this file and in the README. Their dashboard totals are demo activity so the screens are not empty.
 
-**Design.** Deep ink `#141c18`, paper `#f4f1ea`, one accent `#8e3b2f`. Fraunces is set with its soft axis at 0 so the display face is sharper. Public Sans for the interface. The wordmark is SVG text, “Calabrate” and “FINANCING”, not a picture of a logo. Calabrate.com is not a live brand site to copy.
+**Design.** Deep ink `#141c18`, paper `#f4f1ea`, one accent `#8e3b2f`. Fraunces is set with its soft axis at 0 so the display face is sharper. Public Sans for the interface. The wordmark is SVG text, “Collab Create” and “FINANCING”, not a picture of a logo.
 
 ## What we did not copy
 
 - Revenue share or recurring commission. There is no subscription to split. The brief is a fixed fee per onboarded caller.
 - Coupon codes, multi-touch attribution, and sub-IDs. One link is enough for the first version. UTM tags are stored so a creator can tell posts apart later.
-- Automatic payout via Stripe or PayPal. PartnerStack and Rewardful can pay out because they sit on a billing provider. Calabrate does not have that wired, and paying a finance-recruitment bounty with no review would fight the fraud notes above. The payout-details box is labelled as a placeholder.
+- Automatic payout via Stripe or PayPal. PartnerStack and Rewardful can pay out because they sit on a billing provider. Collab Create Financing does not have that wired, and paying a finance-recruitment bounty with no review would fight the fraud notes above. The payout-details box is labelled as a placeholder.
 - Holding every commission for 30 days before it can even be approved. Rewardful’s pending period matches refund windows on card payments. This payout is not a share of a refundable charge. The human approval is the hold. A time delay can be added later if chargebacks or no-shows become the problem.
 - IP address stored in the clear. The ICO treats an IP address as an identifier. We store an HMAC with a separate salt. That is still pseudonymous if the salt leaks, which is why the salt is its own secret and why the fraud view only shows a prefix of the hash.

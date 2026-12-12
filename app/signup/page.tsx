@@ -24,7 +24,7 @@ export default async function SignupPage() {
           <p className="lede">
             {settings.autoApproveAffiliates
               ? "Accounts are approved automatically at the moment, so the link works straight away."
-              : "New accounts wait for approval. You will see your link immediately, and it starts tracking once Calabrate approves you."}
+              : "New accounts wait for approval. You will see your link immediately, and it starts tracking once Collab Create Financing approves you."}
             {" "}You are paid when a referred person finishes onboarding, not when they click or apply.
           </p>
           <SignupForm payout={payout} />
@@ -33,7 +33,7 @@ export default async function SignupPage() {
         <aside className="rate-card">
           <p className="eyebrow">Per onboarded referral</p>
           <p className="rate">{payout}</p>
-          <p>Pending until Calabrate approves it. The amount can change later. A payout keeps the amount in effect on the day onboarding is completed.</p>
+          <p>Pending until Collab Create Financing approves it. The amount can change later. A payout keeps the amount in effect on the day onboarding is completed.</p>
         </aside>
       </div>
     </div>

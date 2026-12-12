@@ -1,8 +1,8 @@
-# Calabrate Financing affiliates
+# Collab Create Financing affiliates
 
-Affiliate programme for [Calabrate Financing](https://calabrate.com). Recruiters and people who publish recruitment content get a unique link. Calabrate pays a configured amount, £10 by default, when a referred person finishes onboarding as a commission-only caller. Clicks and unfinished applications do not earn.
+Affiliate programme for [Collab Create Financing](https://collabcreatefinancing.com). Recruiters and people who publish recruitment content get a unique link. Collab Create Financing pays a configured amount, £10 by default, when a referred person finishes onboarding as a commission-only caller. Clicks and unfinished applications do not earn.
 
-The hostname is not hard-coded. Set `BASE_URL`. The intended production origin is `https://affiliates.calabrate.com`. `calabratefinancing.affiliate` is not a usable address: `.affiliate` is not a domain extension.
+The hostname is not hard-coded. Set `BASE_URL`. The intended production origin is `https://affiliates.collabcreatefinancing.com`. A name ending in `.affiliate` is not a real address, so the origin stays in that one setting.
 
 Why the product is shaped this way is written up in [RESEARCH.md](RESEARCH.md), including the payout recommendation.
 
@@ -33,7 +33,7 @@ These are fictional accounts created by the seed. Change them before a public de
 
 | Who | Email | Password |
 | --- | --- | --- |
-| Admin | `admin@calabrate.local` | `Calabrate-Admin-2026` |
+| Admin | `admin@collabcreatefinancing.local` | `Calabrate-Admin-2026` |
 | Affiliate (Maya Okonkwo) | `maya.okonkwo@example.com` | `Calabrate-Demo-2026` |
 
 The other seeded affiliates share Maya’s password: Jonah Ellison, Priya Ramanathan, Samir Haddad (pending), Elena Voss (suspended). Phone numbers use the Ofcom `07700 900xxx` drama range. One historical payout is £5 so you can see that later changes to the setting do not rewrite old rows.
@@ -82,7 +82,7 @@ npm start
 
 Before a public deploy:
 
-1. Set `BASE_URL` to `https://affiliates.calabrate.com` (or whichever hostname you actually control).
+1. Set `BASE_URL` to `https://affiliates.collabcreatefinancing.com` (or whichever hostname you actually control).
 2. Generate new values for `SESSION_SECRET`, `IP_HASH_SALT`, and `ADMIN_PASSWORD`. The values in `.env.example` are for local demo only.
 3. Put the app behind HTTPS. Cookies are marked Secure only when `BASE_URL` starts with `https://`, so a local `http://localhost` demo still keeps the referral cookie.
 4. Make the proxy overwrite `X-Forwarded-For`. The app trusts the first hop when it hashes an IP.

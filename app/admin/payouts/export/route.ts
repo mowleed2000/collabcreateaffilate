@@ -39,7 +39,7 @@ export async function GET(request: Request) {
   return new NextResponse(lines.join("\n"), {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": "attachment; filename=calabrate-payouts.csv",
+      "Content-Disposition": "attachment; filename=collab-create-financing-payouts.csv",
     },
   });
 }

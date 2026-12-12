@@ -122,7 +122,7 @@ export async function forgotPassword(_prev: FormState, formData: FormData): Prom
     const link = `${baseUrl()}/reset-password?token=${encodeURIComponent(raw)}`;
     await sendMail(
       user.email,
-      "Reset your Calabrate affiliate password",
+      "Reset your Collab Create Financing affiliate password",
       `Use this link within one hour to choose a new password:\n\n${link}\n\nIf you did not ask for this, you can ignore the message. The link expires on its own.`,
     );
   }

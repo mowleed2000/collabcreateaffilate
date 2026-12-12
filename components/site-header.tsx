@@ -10,7 +10,7 @@ export async function SiteHeader() {
     <header className="site-header">
       <div className="brand-rule" />
       <div className="wrap header-inner">
-        <Link href="/" aria-label="Calabrate Financing, home">
+        <Link href="/" aria-label="Collab Create Financing, home">
           <Wordmark />
         </Link>
         <nav className="nav" aria-label="Primary">

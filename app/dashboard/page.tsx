@@ -58,7 +58,7 @@ export default async function DashboardPage() {
       <p className="lede">Paid when someone you referred finishes onboarding as a commission-only caller. The amount is the live setting. A payout keeps whatever amount applied on the day they were marked onboarded, then waits for approval.</p>
 
       {affiliate.status === "PENDING" ? (
-        <p className="banner banner-warn" style={{ marginTop: 18 }}>Your account is waiting for approval. The link is visible, but it will not track clicks until Calabrate approves you.</p>
+        <p className="banner banner-warn" style={{ marginTop: 18 }}>Your account is waiting for approval. The link is visible, but it will not track clicks until Collab Create Financing approves you.</p>
       ) : null}
       {affiliate.status === "SUSPENDED" ? (
         <p className="banner banner-bad" style={{ marginTop: 18 }}>Your account is suspended. The link is switched off. Existing payouts are unchanged and still follow the affiliate terms.</p>
@@ -129,7 +129,7 @@ export default async function DashboardPage() {
           <li>Use the address above. If you shorten it, check that /r/{affiliate.code} still opens.</li>
           <li>Say the role is commission-only and remote. Do not promise what a caller will earn. This page does not quote caller earnings because none are guaranteed.</li>
           <li>The person must open your link and apply in the same browser within {settings.attributionWindowDays} days. Another device will not carry the credit.</li>
-          <li>You are paid after onboarding, and only once Calabrate approves the payout. A click is not a payout.</li>
+          <li>You are paid after onboarding, and only once Collab Create Financing approves the payout. A click is not a payout.</li>
         </ol>
       </section>
     </div>

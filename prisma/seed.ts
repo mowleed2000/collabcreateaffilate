@@ -27,7 +27,7 @@ async function main() {
 
   const adminEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
   const adminPassword = process.env.ADMIN_PASSWORD ?? "";
-  const adminName = process.env.ADMIN_NAME?.trim() || "Calabrate Admin";
+  const adminName = process.env.ADMIN_NAME?.trim() || "Collab Create Financing Admin";
   if (!adminEmail || adminPassword.length < 10) {
     throw new Error("Set ADMIN_EMAIL and ADMIN_PASSWORD (at least 10 characters) in .env before seeding.");
   }
@@ -103,7 +103,7 @@ async function main() {
     status: "APPROVED",
     platform: "Instagram",
     socialHandles: "@priya.hires.demo",
-    recruitmentNote: "I share recruitment explainers on Instagram and would link the Calabrate role page from the caption.",
+    recruitmentNote: "I share recruitment explainers on Instagram and would link the Collab Create Financing role page from the caption.",
   });
   await makeAffiliate({
     name: "Samir Haddad",
